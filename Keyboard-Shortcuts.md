@@ -1,5 +1,4 @@
-# Keyboard Shortcuts
-Shortcuts will set hiding on all selected cells and only work in command mode. 
+Shortcuts set hiding on all selected cells and only work in command mode. 
 
 | Element | Hide | Show |
 |---|:---:|:---:|
