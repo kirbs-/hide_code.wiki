@@ -6,7 +6,7 @@ Hide_code adds HTML, PDF via HTML, and PDF via Latex export options to Jupyter. 
 
 ### Via notebook
 To export via HTML or PDF simply click on the respective button.
-![image4.1](./images/4.1.png)
+![image4.1](https://github.com/kirbs-/hide_code/blob/master/images/4.1.png)
 
 ### Via nbconvert command line
 To export via nbconvert command line, nbconvert 4.2 or later is required. Hide_code adds three export options to nbconvert, hide_code_html, hide_code_pdf, and hide_code_latexpdf. 
