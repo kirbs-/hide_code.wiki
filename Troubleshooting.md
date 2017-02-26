@@ -1,0 +1,18 @@
+## Installation Issues
+
+## 404 Errors
+These errors are usually caused by hide_code's server extension not being loaded. Check Jupyter's console on start up. You should see:
+
+```
+[I 16:30:29.153 NotebookApp] hide_code: Attempting to load hid_code export handler extensions.
+[I 16:30:29.154 NotebookApp] hide_code: Hide_code export handler extensions loaded.
+```
+If the above lines are missing, verify the server extension is enabled with `jupyter nbextension list`. You should see:
+```
+hide_code/hide_code  enabled 
+      - Validating: OK
+```
+
+## 500 Errors
+
+
