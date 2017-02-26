@@ -1,10 +1,5 @@
 Hide_code adds HTML, PDF via HTML, and PDF via Latex export options to Jupyter. Exporting respects hide_code's code, prompt, and output selections; these must be saved prior to exporting. 
 
-This feature continues to evolve. Items on the road map incude:
-* saving as a different file name.
-* support for custom CSS.
-* single click exporting with all code and prompts hidden (similar to how the toolbar button).
-
 ### Notes
 * **Exporting to PDF via HTML requires [wkhtmltopdf](http://wkhtmltopdf.org/)!** 
 * **Exporting to PDF via Latex requires a Tex library.**
