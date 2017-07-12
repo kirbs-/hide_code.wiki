@@ -14,5 +14,6 @@ hide_code/hide_code  enabled
 ```
 
 ## 500 Errors
-
+nbconvert 5.0+ does not work with hide_code. As a temporary patch, downgrade to 4.3.x
+`pip install 'nbconvert==4.3.0' --force-reinstall`
 
