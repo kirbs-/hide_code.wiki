@@ -8,3 +8,4 @@ Features on the TODO list include:
 - Support for custom CSS exporting.
 - View code/prompts/output in notebook, but hidden when exported.
 - Saving exported file with a different filename.
+- Slides exporting.
