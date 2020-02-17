@@ -1,4 +1,12 @@
 ## Installation Issues
+1. `pip install hide_code`
+2. `jupyter nbextension install --py hide_code`
+3. `jupyter nbextension enable --py hide_code`
+4. `jupyter serverextension enable --py hide_code`
+
+## Upgrading with nbextension
+1. `pip install hide_code --upgrade`
+2. `jupyter nbextension install --py hide_code`
 
 ## 404 Errors
 These errors are usually caused by hide_code's server extension not being loaded. Check Jupyter's console on start up. You should see:
